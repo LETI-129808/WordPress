@@ -6,8 +6,8 @@ Ambiente local multi-contentor com WordPress, MySQL e phpMyAdmin.
 - **WordPress:** http://localhost
 - **wp-admin:** http://localhost/wp-admin/
 - **phpMyAdmin:** http://localhost:8081 (utilizador: `root`, password do MySQL no `.env`)
-- **Utilizador wp-admin:** <UTILIZADOR_WP_ADMIN>
-- **Password wp-admin:** <PASSWORD_WP_ADMIN>
+- **Utilizador wp-admin:** Tiago Cunha
+- **Password wp-admin:** YfBfbZFsy5CQJ^W!km
 
 ## Arranque e restauro
 1. Subir serviços: `docker compose up -d`
